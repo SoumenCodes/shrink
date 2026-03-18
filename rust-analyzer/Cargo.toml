@@ -1,0 +1,16 @@
+[package]
+name = "compressor_engine"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+wasm-bindgen = "0.2"
+# For Images
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
+# For PDFs
+lopdf = "0.34" 
+# For handling memory effectively in JS
+js-sys = "0.3"
